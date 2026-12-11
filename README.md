@@ -12,4 +12,4 @@ https://m.youtube.com/watch?v=IeNZ858dXj8
 https://www.youtube.com/live_chat?is_popout=1&v=IeNZ858dXj8
 
 - Android Time Machine
-https://android.levente.net/
+https://android.levente.net/h
